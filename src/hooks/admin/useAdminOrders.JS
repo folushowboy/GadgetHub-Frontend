@@ -13,7 +13,7 @@ import {
     getAdminOrderById,
     updateAdminOrderStatus,
     cancelAdminOrder,
-} from "../../services/admin/adminOrderService.Js";
+} from "../../services/admin/adminOrderService.js";
 
 const ADMIN_ORDERS_KEY = ["private", "admin", "orders"];
 
