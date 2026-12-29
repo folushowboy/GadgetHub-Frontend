@@ -24,7 +24,7 @@ import {
     useAdminOrderById,
     useUpdateAdminOrderStatus,
     useCancelAdminOrder,
-} from "../../hooks/admin/useAdminOrders.Js";
+} from "../../hooks/admin/useAdminOrders.jS";
 
 const PAGE_SIZE = 10;
 
